@@ -57,6 +57,6 @@
     "@oneidentity/zstd-js": "^1.0.3",
     "archiver": "^7.0.1",
     "rpc-anywhere": "1.5.0",
-    "tar": "^6.2.1"
+    "tar": "^7.5.4"
   }
 }
